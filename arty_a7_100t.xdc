@@ -34,6 +34,11 @@ set_property -dict { PACKAGE_PIN K2    IOSTANDARD LVCMOS33 } [get_ports { led3_b
 set_property -dict { PACKAGE_PIN H6    IOSTANDARD LVCMOS33 } [get_ports { led3_g }];
 set_property -dict { PACKAGE_PIN K1    IOSTANDARD LVCMOS33 } [get_ports { led3_r }];
 
+## Pmod SSD on header J? -- TODO: fill in from the Arty A7 reference manual / master XDC
+# set_property -dict { PACKAGE_PIN ???  IOSTANDARD LVCMOS33 } [get_ports { ssd_seg[0] }];
+# TODO: ssd_seg[1] .. ssd_seg[6]
+# TODO: ssd_sel
+
 ## Configuration options (avoids Vivado DRC bitstream warnings)
 set_property CONFIG_VOLTAGE 3.3 [current_design]
 set_property CFGBVS VCCO [current_design]
